@@ -1,0 +1,19 @@
+pcap_data/
+unsw_1_labelled_flows.csv
+__pycache__/
+.ipynb_checkpoints/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Data Files
+pcap_data/
+*.pcap
+*.pcapng
+
+# Ignore Output Files (CSVs and Logs)
+*.csv
+processed_files.log
+
+# Ignore Editor settings
+.vscode/
